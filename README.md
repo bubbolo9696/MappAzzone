@@ -1,5 +1,7 @@
 # MappAzzone — videomapping essenziale
 
+*[Read in English](README.en.md)*
+
 Un solo file (`index.html` + cartella `fonts/`), nessuna installazione, **100% offline** —
 font inclusi in locale, nessun server, nessun CDN, nessun browser esterno:
 l'app nativa in `/Applicazioni/MappAzzone.app` (sorgente in `src-macos/`,
